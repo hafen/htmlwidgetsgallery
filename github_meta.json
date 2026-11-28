@@ -470,10 +470,10 @@
   },
   "ropensci_plotly": {
     "cran": true,
-    "stargazers_count": 2686,
+    "stargazers_count": 2685,
     "open_issues_count": 766,
     "forks_count": 642,
-    "watchers_count": 2686
+    "watchers_count": 2685
   },
   "tutuchan_morrisjs": {
     "cran": false,
@@ -772,7 +772,7 @@
   "athospd_wavesurfer": {
     "cran": false,
     "stargazers_count": 74,
-    "open_issues_count": 2,
+    "open_issues_count": 3,
     "forks_count": 14,
     "watchers_count": 74
   },
