@@ -87,13 +87,13 @@
     "cran": true,
     "stargazers_count": 845,
     "open_issues_count": 322,
-    "forks_count": 503,
+    "forks_count": 502,
     "watchers_count": 845
   },
   "rstudio_DT": {
     "cran": true,
     "stargazers_count": 621,
-    "open_issues_count": 209,
+    "open_issues_count": 210,
     "forks_count": 179,
     "watchers_count": 621
   },
@@ -120,17 +120,17 @@
   },
   "christophergandrud_networkD3": {
     "cran": true,
-    "stargazers_count": 657,
+    "stargazers_count": 658,
     "open_issues_count": 84,
     "forks_count": 260,
-    "watchers_count": 657
+    "watchers_count": 658
   },
   "bwlewis_rthreejs": {
     "cran": true,
-    "stargazers_count": 307,
+    "stargazers_count": 306,
     "open_issues_count": 37,
     "forks_count": 57,
-    "watchers_count": 307
+    "watchers_count": 306
   },
   "rich-iannone_DiagrammeR": {
     "cran": true,
@@ -569,7 +569,7 @@
   "neuhausi_canvasXpress": {
     "cran": true,
     "stargazers_count": 318,
-    "open_issues_count": 3,
+    "open_issues_count": 1,
     "forks_count": 45,
     "watchers_count": 318
   },
