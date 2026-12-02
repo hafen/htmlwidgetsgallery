@@ -100,7 +100,7 @@
   "rstudio_dygraphs": {
     "cran": true,
     "stargazers_count": 369,
-    "open_issues_count": 122,
+    "open_issues_count": 121,
     "forks_count": 188,
     "watchers_count": 369
   },
@@ -569,7 +569,7 @@
   "neuhausi_canvasXpress": {
     "cran": true,
     "stargazers_count": 318,
-    "open_issues_count": 1,
+    "open_issues_count": 4,
     "forks_count": 45,
     "watchers_count": 318
   },
@@ -786,7 +786,7 @@
   "dreamRs_apexcharter": {
     "cran": true,
     "stargazers_count": 151,
-    "open_issues_count": 12,
+    "open_issues_count": 14,
     "forks_count": 14,
     "watchers_count": 151
   },
