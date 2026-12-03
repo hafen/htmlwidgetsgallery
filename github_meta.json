@@ -471,8 +471,8 @@
   "ropensci_plotly": {
     "cran": true,
     "stargazers_count": 2686,
-    "open_issues_count": 766,
-    "forks_count": 642,
+    "open_issues_count": 768,
+    "forks_count": 643,
     "watchers_count": 2686
   },
   "tutuchan_morrisjs": {
@@ -569,7 +569,7 @@
   "neuhausi_canvasXpress": {
     "cran": true,
     "stargazers_count": 318,
-    "open_issues_count": 4,
+    "open_issues_count": 1,
     "forks_count": 45,
     "watchers_count": 318
   },
