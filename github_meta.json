@@ -1,10 +1,10 @@
 {
   "Kanaries_GWalkR": {
     "cran": true,
-    "stargazers_count": 554,
+    "stargazers_count": 553,
     "open_issues_count": 14,
     "forks_count": 57,
-    "watchers_count": 554
+    "watchers_count": 553
   },
   "DIGI-VUB_recogito": {
     "cran": true,
@@ -64,10 +64,10 @@
   },
   "metrumresearchgroup_slickR": {
     "cran": false,
-    "stargazers_count": 162,
+    "stargazers_count": 161,
     "open_issues_count": 19,
     "forks_count": 15,
-    "watchers_count": 162
+    "watchers_count": 161
   },
   "htmlwidgets_datamaps": {
     "cran": false,
@@ -99,17 +99,17 @@
   },
   "rstudio_dygraphs": {
     "cran": true,
-    "stargazers_count": 369,
+    "stargazers_count": 368,
     "open_issues_count": 121,
     "forks_count": 188,
-    "watchers_count": 369
+    "watchers_count": 368
   },
   "hrbrmstr_metricsgraphics": {
     "cran": false,
-    "stargazers_count": 130,
+    "stargazers_count": 131,
     "open_issues_count": 22,
     "forks_count": 35,
-    "watchers_count": 130
+    "watchers_count": 131
   },
   "hrbrmstr_streamgraph": {
     "cran": false,
@@ -169,17 +169,17 @@
   },
   "ThomasSiegmund_D3TableFilter": {
     "cran": false,
-    "stargazers_count": 64,
+    "stargazers_count": 65,
     "open_issues_count": 14,
     "forks_count": 16,
-    "watchers_count": 64
+    "watchers_count": 65
   },
   "jrowen_rhandsontable": {
     "cran": true,
-    "stargazers_count": 390,
+    "stargazers_count": 389,
     "open_issues_count": 167,
     "forks_count": 148,
-    "watchers_count": 390
+    "watchers_count": 389
   },
   "timelyportfolio_rcdimple": {
     "cran": false,
@@ -190,10 +190,10 @@
   },
   "timelyportfolio_sortableR": {
     "cran": false,
-    "stargazers_count": 137,
+    "stargazers_count": 136,
     "open_issues_count": 20,
     "forks_count": 32,
-    "watchers_count": 137
+    "watchers_count": 136
   },
   "timelyportfolio_parcoords": {
     "cran": false,
@@ -309,10 +309,10 @@
   },
   "rstudio_d3heatmap": {
     "cran": false,
-    "stargazers_count": 237,
+    "stargazers_count": 236,
     "open_issues_count": 45,
     "forks_count": 93,
-    "watchers_count": 237
+    "watchers_count": 236
   },
   "smartinsightsfromdata_rpivotTable": {
     "cran": true,
@@ -470,10 +470,10 @@
   },
   "ropensci_plotly": {
     "cran": true,
-    "stargazers_count": 2685,
+    "stargazers_count": 2686,
     "open_issues_count": 775,
     "forks_count": 643,
-    "watchers_count": 2685
+    "watchers_count": 2686
   },
   "tutuchan_morrisjs": {
     "cran": false,
@@ -491,10 +491,10 @@
   },
   "davidgohel_ggiraph": {
     "cran": true,
-    "stargazers_count": 882,
+    "stargazers_count": 881,
     "open_issues_count": 5,
     "forks_count": 81,
-    "watchers_count": 882
+    "watchers_count": 881
   },
   "SymbolixAU_googleway": {
     "cran": true,
@@ -548,7 +548,7 @@
   "juba_scatterD3": {
     "cran": true,
     "stargazers_count": 162,
-    "open_issues_count": 5,
+    "open_issues_count": 4,
     "forks_count": 21,
     "watchers_count": 162
   },
@@ -561,10 +561,10 @@
   },
   "datastorm-open_visNetwork": {
     "cran": true,
-    "stargazers_count": 562,
+    "stargazers_count": 561,
     "open_issues_count": 156,
     "forks_count": 125,
-    "watchers_count": 562
+    "watchers_count": 561
   },
   "neuhausi_canvasXpress": {
     "cran": true,
@@ -624,10 +624,10 @@
   },
   "talgalili_heatmaply": {
     "cran": true,
-    "stargazers_count": 411,
+    "stargazers_count": 410,
     "open_issues_count": 39,
     "forks_count": 74,
-    "watchers_count": 411
+    "watchers_count": 410
   },
   "paulofelipe_D3plusR": {
     "cran": false,
@@ -652,10 +652,10 @@
   },
   "rte-antares-rpackage_manipulateWidget": {
     "cran": true,
-    "stargazers_count": 131,
+    "stargazers_count": 132,
     "open_issues_count": 18,
     "forks_count": 12,
-    "watchers_count": 131
+    "watchers_count": 132
   },
   "lvulliard_BioCircos_R": {
     "cran": false,
@@ -715,10 +715,10 @@
   },
   "JohnCoene_echarts4r": {
     "cran": true,
-    "stargazers_count": 632,
+    "stargazers_count": 631,
     "open_issues_count": 171,
     "forks_count": 88,
-    "watchers_count": 632
+    "watchers_count": 631
   },
   "helgasoft_echarty": {
     "cran": true,
