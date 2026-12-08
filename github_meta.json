@@ -596,10 +596,10 @@
   },
   "lchiffon_wordcloud2": {
     "cran": true,
-    "stargazers_count": 415,
+    "stargazers_count": 416,
     "open_issues_count": 49,
     "forks_count": 106,
-    "watchers_count": 415
+    "watchers_count": 416
   },
   "kitware_candela": {
     "cran": false,
@@ -717,7 +717,7 @@
     "cran": true,
     "stargazers_count": 631,
     "open_issues_count": 171,
-    "forks_count": 88,
+    "forks_count": 87,
     "watchers_count": 631
   },
   "helgasoft_echarty": {
