@@ -99,10 +99,10 @@
   },
   "rstudio_dygraphs": {
     "cran": true,
-    "stargazers_count": 368,
+    "stargazers_count": 367,
     "open_issues_count": 121,
     "forks_count": 188,
-    "watchers_count": 368
+    "watchers_count": 367
   },
   "hrbrmstr_metricsgraphics": {
     "cran": false,
@@ -547,10 +547,10 @@
   },
   "juba_scatterD3": {
     "cran": true,
-    "stargazers_count": 162,
+    "stargazers_count": 161,
     "open_issues_count": 4,
     "forks_count": 21,
-    "watchers_count": 162
+    "watchers_count": 161
   },
   "mtennekes_tmap": {
     "cran": true,
@@ -568,10 +568,10 @@
   },
   "neuhausi_canvasXpress": {
     "cran": true,
-    "stargazers_count": 318,
-    "open_issues_count": 1,
+    "stargazers_count": 317,
+    "open_issues_count": 2,
     "forks_count": 45,
-    "watchers_count": 318
+    "watchers_count": 317
   },
   "mrjoh3_c3": {
     "cran": true,
@@ -806,10 +806,10 @@
   },
   "JohnCoene_grapher": {
     "cran": false,
-    "stargazers_count": 94,
+    "stargazers_count": 93,
     "open_issues_count": 19,
     "forks_count": 3,
-    "watchers_count": 94
+    "watchers_count": 93
   },
   "JohnCoene_g2r": {
     "cran": false,
