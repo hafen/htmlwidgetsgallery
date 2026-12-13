@@ -87,7 +87,7 @@
     "cran": true,
     "stargazers_count": 844,
     "open_issues_count": 322,
-    "forks_count": 502,
+    "forks_count": 501,
     "watchers_count": 844
   },
   "rstudio_DT": {
@@ -121,7 +121,7 @@
   "christophergandrud_networkD3": {
     "cran": true,
     "stargazers_count": 656,
-    "open_issues_count": 84,
+    "open_issues_count": 86,
     "forks_count": 260,
     "watchers_count": 656
   },
@@ -471,7 +471,7 @@
   "ropensci_plotly": {
     "cran": true,
     "stargazers_count": 2686,
-    "open_issues_count": 776,
+    "open_issues_count": 778,
     "forks_count": 644,
     "watchers_count": 2686
   },
