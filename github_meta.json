@@ -471,7 +471,7 @@
   "ropensci_plotly": {
     "cran": true,
     "stargazers_count": 2685,
-    "open_issues_count": 782,
+    "open_issues_count": 783,
     "forks_count": 643,
     "watchers_count": 2685
   },
@@ -512,10 +512,10 @@
   },
   "environmentalinformatics-marburg_mapview": {
     "cran": true,
-    "stargazers_count": 555,
+    "stargazers_count": 554,
     "open_issues_count": 103,
     "forks_count": 97,
-    "watchers_count": 555
+    "watchers_count": 554
   },
   "cran_qrage": {
     "cran": false,
@@ -569,7 +569,7 @@
   "neuhausi_canvasXpress": {
     "cran": true,
     "stargazers_count": 317,
-    "open_issues_count": 4,
+    "open_issues_count": 3,
     "forks_count": 45,
     "watchers_count": 317
   },
