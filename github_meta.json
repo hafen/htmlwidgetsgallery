@@ -470,10 +470,10 @@
   },
   "ropensci_plotly": {
     "cran": true,
-    "stargazers_count": 2687,
+    "stargazers_count": 2685,
     "open_issues_count": 782,
     "forks_count": 643,
-    "watchers_count": 2687
+    "watchers_count": 2685
   },
   "tutuchan_morrisjs": {
     "cran": false,
@@ -786,7 +786,7 @@
   "dreamRs_apexcharter": {
     "cran": true,
     "stargazers_count": 151,
-    "open_issues_count": 14,
+    "open_issues_count": 15,
     "forks_count": 14,
     "watchers_count": 151
   },
