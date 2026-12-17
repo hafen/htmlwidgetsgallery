@@ -92,10 +92,10 @@
   },
   "rstudio_DT": {
     "cran": true,
-    "stargazers_count": 621,
+    "stargazers_count": 620,
     "open_issues_count": 215,
     "forks_count": 179,
-    "watchers_count": 621
+    "watchers_count": 620
   },
   "rstudio_dygraphs": {
     "cran": true,
@@ -129,15 +129,15 @@
     "cran": true,
     "stargazers_count": 306,
     "open_issues_count": 37,
-    "forks_count": 57,
+    "forks_count": 58,
     "watchers_count": 306
   },
   "rich-iannone_DiagrammeR": {
     "cran": true,
-    "stargazers_count": 1749,
+    "stargazers_count": 1750,
     "open_issues_count": 172,
     "forks_count": 243,
-    "watchers_count": 1749
+    "watchers_count": 1750
   },
   "jpmarindiaz_sigmaGraph": {
     "cran": false,
@@ -506,7 +506,7 @@
   "jbkunst_highcharter": {
     "cran": true,
     "stargazers_count": 742,
-    "open_issues_count": 16,
+    "open_issues_count": 12,
     "forks_count": 156,
     "watchers_count": 742
   },
