@@ -2,7 +2,7 @@
   "Kanaries_GWalkR": {
     "cran": true,
     "stargazers_count": 554,
-    "open_issues_count": 14,
+    "open_issues_count": 15,
     "forks_count": 57,
     "watchers_count": 554
   },
@@ -324,8 +324,8 @@
   "renkun-ken_formattable": {
     "cran": true,
     "stargazers_count": 699,
-    "open_issues_count": 66,
-    "forks_count": 75,
+    "open_issues_count": 67,
+    "forks_count": 76,
     "watchers_count": 699
   },
   "jcheng5_bubbles": {
