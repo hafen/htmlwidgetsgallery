@@ -87,7 +87,7 @@
     "cran": true,
     "stargazers_count": 844,
     "open_issues_count": 322,
-    "forks_count": 501,
+    "forks_count": 500,
     "watchers_count": 844
   },
   "rstudio_DT": {
@@ -506,7 +506,7 @@
   "jbkunst_highcharter": {
     "cran": true,
     "stargazers_count": 742,
-    "open_issues_count": 12,
+    "open_issues_count": 0,
     "forks_count": 156,
     "watchers_count": 742
   },
