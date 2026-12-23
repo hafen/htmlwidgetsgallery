@@ -86,7 +86,7 @@
   "rstudio_leaflet": {
     "cran": true,
     "stargazers_count": 844,
-    "open_issues_count": 322,
+    "open_issues_count": 323,
     "forks_count": 500,
     "watchers_count": 844
   },
@@ -100,8 +100,8 @@
   "rstudio_dygraphs": {
     "cran": true,
     "stargazers_count": 367,
-    "open_issues_count": 121,
-    "forks_count": 188,
+    "open_issues_count": 120,
+    "forks_count": 189,
     "watchers_count": 367
   },
   "hrbrmstr_metricsgraphics": {
@@ -135,8 +135,8 @@
   "rich-iannone_DiagrammeR": {
     "cran": true,
     "stargazers_count": 1750,
-    "open_issues_count": 172,
-    "forks_count": 243,
+    "open_issues_count": 173,
+    "forks_count": 244,
     "watchers_count": 1750
   },
   "jpmarindiaz_sigmaGraph": {
@@ -191,8 +191,8 @@
   "timelyportfolio_sortableR": {
     "cran": false,
     "stargazers_count": 136,
-    "open_issues_count": 20,
-    "forks_count": 32,
+    "open_issues_count": 21,
+    "forks_count": 33,
     "watchers_count": 136
   },
   "timelyportfolio_parcoords": {
@@ -471,7 +471,7 @@
   "ropensci_plotly": {
     "cran": true,
     "stargazers_count": 2684,
-    "open_issues_count": 784,
+    "open_issues_count": 785,
     "forks_count": 643,
     "watchers_count": 2684
   },
@@ -548,7 +548,7 @@
   "juba_scatterD3": {
     "cran": true,
     "stargazers_count": 161,
-    "open_issues_count": 4,
+    "open_issues_count": 5,
     "forks_count": 21,
     "watchers_count": 161
   },
@@ -625,8 +625,8 @@
   "talgalili_heatmaply": {
     "cran": true,
     "stargazers_count": 411,
-    "open_issues_count": 39,
-    "forks_count": 73,
+    "open_issues_count": 40,
+    "forks_count": 74,
     "watchers_count": 411
   },
   "paulofelipe_D3plusR": {
@@ -786,7 +786,7 @@
   "dreamRs_apexcharter": {
     "cran": true,
     "stargazers_count": 151,
-    "open_issues_count": 14,
+    "open_issues_count": 15,
     "forks_count": 14,
     "watchers_count": 151
   },
