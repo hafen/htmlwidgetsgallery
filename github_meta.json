@@ -1,10 +1,10 @@
 {
   "Kanaries_GWalkR": {
     "cran": true,
-    "stargazers_count": 554,
+    "stargazers_count": 556,
     "open_issues_count": 15,
     "forks_count": 57,
-    "watchers_count": 554
+    "watchers_count": 556
   },
   "DIGI-VUB_recogito": {
     "cran": true,
@@ -100,7 +100,7 @@
   "rstudio_dygraphs": {
     "cran": true,
     "stargazers_count": 367,
-    "open_issues_count": 120,
+    "open_issues_count": 121,
     "forks_count": 189,
     "watchers_count": 367
   },
@@ -472,7 +472,7 @@
     "cran": true,
     "stargazers_count": 2684,
     "open_issues_count": 785,
-    "forks_count": 643,
+    "forks_count": 642,
     "watchers_count": 2684
   },
   "tutuchan_morrisjs": {
@@ -512,10 +512,10 @@
   },
   "environmentalinformatics-marburg_mapview": {
     "cran": true,
-    "stargazers_count": 554,
+    "stargazers_count": 555,
     "open_issues_count": 103,
-    "forks_count": 97,
-    "watchers_count": 554
+    "forks_count": 98,
+    "watchers_count": 555
   },
   "cran_qrage": {
     "cran": false,
@@ -598,7 +598,7 @@
     "cran": true,
     "stargazers_count": 416,
     "open_issues_count": 49,
-    "forks_count": 106,
+    "forks_count": 105,
     "watchers_count": 416
   },
   "kitware_candela": {
