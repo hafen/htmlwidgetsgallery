@@ -100,7 +100,7 @@
   "rstudio_dygraphs": {
     "cran": true,
     "stargazers_count": 367,
-    "open_issues_count": 125,
+    "open_issues_count": 126,
     "forks_count": 189,
     "watchers_count": 367
   },
@@ -590,8 +590,8 @@
   "daattali_timevis": {
     "cran": true,
     "stargazers_count": 684,
-    "open_issues_count": 4,
-    "forks_count": 154,
+    "open_issues_count": 5,
+    "forks_count": 155,
     "watchers_count": 684
   },
   "lchiffon_wordcloud2": {
