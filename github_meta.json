@@ -191,7 +191,7 @@
   "timelyportfolio_sortableR": {
     "cran": false,
     "stargazers_count": 136,
-    "open_issues_count": 21,
+    "open_issues_count": 22,
     "forks_count": 32,
     "watchers_count": 136
   },
@@ -591,7 +591,7 @@
     "cran": true,
     "stargazers_count": 684,
     "open_issues_count": 5,
-    "forks_count": 155,
+    "forks_count": 154,
     "watchers_count": 684
   },
   "lchiffon_wordcloud2": {
