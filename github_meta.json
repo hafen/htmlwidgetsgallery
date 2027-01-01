@@ -177,7 +177,7 @@
   "jrowen_rhandsontable": {
     "cran": true,
     "stargazers_count": 389,
-    "open_issues_count": 159,
+    "open_issues_count": 149,
     "forks_count": 148,
     "watchers_count": 389
   },
@@ -190,10 +190,10 @@
   },
   "timelyportfolio_sortableR": {
     "cran": false,
-    "stargazers_count": 136,
+    "stargazers_count": 137,
     "open_issues_count": 1,
     "forks_count": 32,
-    "watchers_count": 136
+    "watchers_count": 137
   },
   "timelyportfolio_parcoords": {
     "cran": false,
